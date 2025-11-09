@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: events
+  redis:
+    host: ${REDIS_HOST:localhost}
+    port: 6379
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info,prometheus"
